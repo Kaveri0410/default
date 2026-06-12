@@ -1,14 +1,14 @@
 pipeline {
 
   environment {
-    PROJECT = "qwiklabs-gcp-02-e499dcf18cb0"
+    PROJECT = "qwiklabs-gcp-01-cb4248073bca"
     APP_NAME = "gceme"
     FE_SVC_NAME = "${APP_NAME}-frontend"
     CLUSTER = "jenkins-cd"
-    CLUSTER_ZONE = "us-east1-d"
+    CLUSTER_ZONE = "europe-west1-b"
     IMAGE_TAG = "gcr.io/${PROJECT}/${APP_NAME}:${env.BRANCH_NAME}.${env.BUILD_NUMBER}"
     JENKINS_CRED = "${PROJECT}"
-  }
+}
 
   agent {
     kubernetes {
